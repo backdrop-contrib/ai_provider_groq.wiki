@@ -1,5 +1,3 @@
-## AI Provider Groq
-
 Use Groq-hosted models in Backdrop for chat or convert recorded speech to text with Whisper. Compatible chat models can also accept images or call tools.
 
 ## Set up Backdrop
